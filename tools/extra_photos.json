@@ -6,6 +6,24 @@
    "url": "https://oa-psa.libnova.com/",
    "type": "other",
    "accessed": "2026-12-20"
+  },
+  "schuylkill-map-1864": {
+   "citation": "James D. Scott, Map of Schuylkill County, Pennsylvania, 1864 (Library of Congress), via Wynning History",
+   "url": "https://wynninghistory.com/2020/02/21/1864-map/",
+   "type": "other",
+   "accessed": "2026-12-26"
+  },
+  "art-work-schuylkill-1896": {
+   "citation": "Art Work of Schuylkill County (W. H. Parish, 1896), Penn State University Libraries",
+   "url": "https://digital.libraries.psu.edu/digital/collection/digitalbks4/id/1326",
+   "type": "other",
+   "accessed": "2026-12-26"
+  },
+  "coalregion-pictures": {
+   "citation": "coalregion.com, pictures page",
+   "url": "https://coalregion.com/pictures.php",
+   "type": "other",
+   "accessed": "2026-12-26"
   }
  },
  "photos": [
@@ -1001,6 +1019,52 @@
    "source": "psa-mg213",
    "place_ids": [
     "gnis-shenandoah"
+   ]
+  },
+  {
+   "file": "photos/unplaced-coal-ridge-drawing-1864.webp",
+   "caption": "\"Coal Ridge Colliery, Blakiston, Frecke & Co.\" A drawing from the border of an 1864 county map, not a photo. Which Coal Ridge mine it shows is not known.",
+   "date": "1864",
+   "date_approximate": false,
+   "credit": "James D. Scott, \"Map of Schuylkill County, Pennsylvania,\" 1864. Library of Congress map, via Wynning History (https://wynninghistory.com/2020/02/21/1864-map/). Public domain by date.",
+   "license_status": "public domain",
+   "source": "schuylkill-map-1864",
+   "place_ids": []
+  },
+  {
+   "file": "photos/unplaced-shenandoah-breaker-rau.webp",
+   "caption": "\"Coal Breaker, Shenandoah, Pa.\" (printed on the mount). A photograph by W. H. Rau. The colliery is not known.",
+   "date": null,
+   "date_approximate": false,
+   "credit": "W. H. Rau. Via coalregion.com (https://coalregion.com/pictures.php). Reuse terms not stated.",
+   "license_status": "unknown",
+   "source": "coalregion-pictures",
+   "place_ids": [
+    "gnis-shenandoah"
+   ]
+  },
+  {
+   "file": "photos/unplaced-shenandoah-1896.webp",
+   "caption": "\"Scene at Shenandoah coal mining\" (printed caption), 1896. The colliery is not known.",
+   "date": "1896",
+   "date_approximate": false,
+   "credit": "Art Work of Schuylkill County (W. H. Parish, 1896), Penn State University Libraries (https://digital.libraries.psu.edu/digital/collection/digitalbks4/id/1326). Public domain by date.",
+   "license_status": "public domain",
+   "source": "art-work-schuylkill-1896",
+   "place_ids": [
+    "gnis-shenandoah"
+   ]
+  },
+  {
+   "file": "photos/unplaced-mahanoy-city-1896.webp",
+   "caption": "\"Coal Breaker, Mahanoy City\" (printed caption), 1896. The colliery is not known.",
+   "date": "1896",
+   "date_approximate": false,
+   "credit": "Art Work of Schuylkill County (W. H. Parish, 1896), Penn State University Libraries (https://digital.libraries.psu.edu/digital/collection/digitalbks4/id/1326). Public domain by date.",
+   "license_status": "public domain",
+   "source": "art-work-schuylkill-1896",
+   "place_ids": [
+    "gnis-mahanoy-city"
    ]
   }
  ]
