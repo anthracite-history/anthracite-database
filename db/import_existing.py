@@ -436,17 +436,20 @@ def import_extra_photos(conn, src):
     sids = _curated_sources(conn, src, data)
     n = 0
     for ph in data["photos"]:
-        if conn.execute("SELECT 1 FROM photos WHERE file_path = ?", (ph["file"],)).fetchone():
-            continue
-        cur = conn.execute("""INSERT INTO photos (file_path, caption, date_taken, date_approximate, credit_text,
-                              license_status, source_id) VALUES (?,?,?,?,?,?,?)""", (
-            ph["file"], ph.get("caption"), ph.get("date"), 1 if ph.get("date_approximate") else 0,
-            ph["credit"], ph["license_status"], sids[ph["source"]]))
-        for i, pid in enumerate(ph["place_ids"]):
+        # A photo that is also on the map is already stored; it still gets its place links below.
+        row = conn.execute("SELECT id FROM photos WHERE file_path = ?", (ph["file"],)).fetchone()
+        if row:
+            photo_id = row["id"]
+        else:
+            photo_id = conn.execute("""INSERT INTO photos (file_path, caption, date_taken, date_approximate, credit_text,
+                                       license_status, source_id) VALUES (?,?,?,?,?,?,?)""", (
+                ph["file"], ph.get("caption"), ph.get("date"), 1 if ph.get("date_approximate") else 0,
+                ph["credit"], ph["license_status"], sids[ph["source"]])).lastrowid
+            n += 1
+        for pid in ph["place_ids"]:
             if _known_place(conn, pid, "extra_photos.json"):
                 conn.execute("INSERT OR IGNORE INTO photo_places (photo_id, place_id, is_primary) VALUES (?,?,0)",
-                             (cur.lastrowid, pid))
-        n += 1
+                             (photo_id, pid))
     return n
 
 
