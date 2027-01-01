@@ -54,6 +54,7 @@ gnis-ashmore-yards,Ashmore Yards,locale,,,40.96481,-75.89714,,
 gnis-askam,Askam,village,,,41.19869,-75.95437,,
 gnis-atco,Atco,village,,,41.6212,-75.08573,,
 gnis-atlas,Atlas,village,,,40.79981,-76.42773,,
+atlas-breaker,Atlas Breaker,breaker,Northumberland County,,40.798,-76.4277,,1962
 gnis-atlas-colliery-station,Atlas Colliery Station,locale,,,40.79564,-76.43356,,
 gnis-auburn,Auburn,village,,,40.59842,-76.09327,,
 gnis-auburn-center,Auburn Center,village,,,41.6898,-76.03659,,
@@ -1641,7 +1642,7 @@ gnis-overlook,Overlook,village,,,40.82009,-76.57496,,
 gnis-oxford-shaft,Oxford Shaft,mine,,,41.40841,-75.67908,,
 packer-no-3-colliery,Packer No. 3 Colliery,colliery,Schuylkill County,,40.81837,-76.22277,1865,1906
 packer-no-4-colliery,Packer No. 4 Colliery,colliery,Schuylkill County,,40.81387,-76.22977,1875,1933
-packer-no-5-colliery,Packer No. 5 Colliery,colliery,Schuylkill County,,40.8,-76.2677,1884,1947
+packer-no-5-colliery,Packer No. 5 Colliery,colliery,Schuylkill County,,40.8,-76.2677,1884,1959
 gnis-packerton,Packerton,village,,,40.85509,-75.71908,,
 gnis-packerton-junction,Packerton Junction,village,,,40.86342,-75.72102,,
 gnis-painter-den-club,Painter Den Club,locale,,,41.38758,-76.368,,
@@ -1940,6 +1941,7 @@ gnis-sandy-run-junction,Sandy Run Junction,locale,,,41.03064,-75.84547,,
 gnis-sangree,Sangree,village,,,40.35509,-76.8008,,
 gnis-satterfield,Satterfield,locale,,,41.51063,-76.408,,
 gnis-satterfield-2,Satterfield,village,,,41.49035,-76.40855,,
+savitski-breaker-atlas,Savitski Breaker,breaker,Northumberland County,,40.7983,-76.425,,1978
 gnis-saylorsville,Saylorsville,village,,,41.04064,-75.69352,,
 sayre-colliery,Sayre Colliery,colliery,Northumberland County,,40.80328,-76.4007,1905,1931
 gnis-scale-siding,Scale Siding,locale,,,41.01009,-75.76408,,
@@ -2359,7 +2361,7 @@ gnis-west-pittston,West Pittston,village,,,41.32758,-75.79297,,
 gnis-west-pittston-junction-station,West Pittston Junction Station,locale,,,41.33425,-75.79797,,
 gnis-west-pittston-station,West Pittston Station,locale,,,41.34369,-75.80603,,
 gnis-west-scranton-post-office,West Scranton Post Office,post office,,,41.41178,-75.68059,,
-west-shenandoah-colliery,West Shenandoah Colliery,colliery,Schuylkill County,,40.81628,-76.20948,1869,1928
+west-shenandoah-colliery,West Shenandoah Colliery,colliery,Schuylkill County,,40.81628,-76.20948,1869,1938
 gnis-west-william-penn,West William Penn,village,,,40.80759,-76.23716,,
 gnis-west-wyoming,West Wyoming,village,,,41.3198,-75.84603,,
 gnis-westminster,Westminster,village,,,41.27841,-75.77547,,
